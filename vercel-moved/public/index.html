@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sistem PPE telah berpindah</title>
+<style>
+  :root { --bg:#fffbeb; --card:#fff; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --brand:#d97706; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0b1220; --card:#111a2e; --ink:#e2e8f0; --muted:#94a3b8; --line:#1e293b; } }
+  * { box-sizing:border-box }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px 16px;
+         background:var(--bg); color:var(--ink); font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif }
+  .card { width:100%; max-width:520px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px; box-shadow:0 10px 30px rgba(0,0,0,.06) }
+  .logo { display:flex; align-items:center; gap:10px; margin-bottom:20px }
+  .ic { width:40px; height:40px; border-radius:10px; background:var(--brand); display:flex; align-items:center; justify-content:center }
+  .logo b { display:block } .logo small { color:var(--muted); font-size:12px }
+  h1 { font-size:22px; margin:0 0 6px } p { margin:0 0 6px; color:var(--muted) } .en { font-size:14px }
+  .btns { display:grid; gap:12px; margin-top:22px }
+  a.btn { display:block; text-decoration:none; border:1px solid var(--line); border-radius:12px; padding:14px 16px; color:var(--ink) }
+  a.btn:hover { border-color:var(--brand) } a.btn.primary { background:var(--brand); border-color:var(--brand); color:#fff }
+  a.btn b { display:block } a.btn span { font-size:13px; opacity:.85; word-break:break-all }
+  .note { margin-top:18px; font-size:13px; color:var(--muted) }
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="logo"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M14 6a6 6 0 0 1 6 6v3"/><path d="M4 15v-3a6 6 0 0 1 6-6"/><rect x="2" y="15" width="20" height="4" rx="1"/></svg></span>
+    <div><b>Sistem PPE</b><small>Permohonan Peralatan Perlindungan Diri</small></div></div>
+  <h1>Sistem PPE telah berpindah ke MySR</h1>
+  <p>Permohonan PPE tidak lagi dibuat di sini. Sila guna pautan baharu di bawah — tiada log masuk diperlukan untuk pekerja.</p>
+  <p class="en">The PPE system has moved to MySR. Please use one of the links below.</p>
+  <div class="btns">
+    <a class="btn primary" href="http://175.136.248.101:88/borang-ppe"><b>MySR All (Worldwide)</b><span>http://175.136.248.101:88/borang-ppe</span></a>
+    <a class="btn" href="http://192.168.0.108/borang-ppe"><b>MySR HQ (Wifi Office)</b><span>http://192.168.0.108/borang-ppe — hanya dalam rangkaian pejabat</span></a>
+  </div>
+  <p class="note">HR: log masuk MySR dan buka app PPE. Semua permohonan lama telah dipindahkan ke MySR.</p>
+</main>
+</body>
+</html>
